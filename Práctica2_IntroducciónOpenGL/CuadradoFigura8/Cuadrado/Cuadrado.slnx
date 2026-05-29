@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Cuadrado/Cuadrado.vcxproj" Id="effdcaa3-2791-47bd-84db-fe7fc5219bf7" />
+</Solution>

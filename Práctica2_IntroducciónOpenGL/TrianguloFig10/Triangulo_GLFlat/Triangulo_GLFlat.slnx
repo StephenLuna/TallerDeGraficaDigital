@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Triangulo_GLFlat/Triangulo_GLFlat.vcxproj" />
+</Solution>

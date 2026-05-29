@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Stephen\\OneDrive\\EnEste_EquipoPC\\Documents\\Code_Time\\C\u002B\u002B Lenguaje\\C\u002B\u002B_And_OpenGL\\Pr\u00E1cticas_Gr\u00E1ficasComp\\Pr\u00E1ctica_2\\LineasCruzadas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3551F51F-E1D2-4E46-8A82-8DE3355461B8}|LineasCruzadas\\LineasCruzadas.vcxproj|C:\\Users\\Stephen\\OneDrive\\EnEste_EquipoPC\\Documents\\Code_Time\\C\u002B\u002B Lenguaje\\C\u002B\u002B_And_OpenGL\\Pr\u00E1cticas_Gr\u00E1ficasComp\\Pr\u00E1ctica_2\\LineasCruzadas\\LineasCruzadas\\LineasCruzadas.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3551F51F-E1D2-4E46-8A82-8DE3355461B8}|LineasCruzadas\\LineasCruzadas.vcxproj|solutionrelative:LineasCruzadas\\LineasCruzadas.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LineasCruzadas.cpp",
+              "DocumentMoniker": "C:\\Users\\Stephen\\OneDrive\\EnEste_EquipoPC\\Documents\\Code_Time\\C\u002B\u002B Lenguaje\\C\u002B\u002B_And_OpenGL\\Pr\u00E1cticas_Gr\u00E1ficasComp\\Pr\u00E1ctica_2\\LineasCruzadas\\LineasCruzadas\\LineasCruzadas.cpp",
+              "RelativeDocumentMoniker": "LineasCruzadas\\LineasCruzadas.cpp",
+              "ToolTip": "C:\\Users\\Stephen\\OneDrive\\EnEste_EquipoPC\\Documents\\Code_Time\\C\u002B\u002B Lenguaje\\C\u002B\u002B_And_OpenGL\\Pr\u00E1cticas_Gr\u00E1ficasComp\\Pr\u00E1ctica_2\\LineasCruzadas\\LineasCruzadas\\LineasCruzadas.cpp*",
+              "RelativeToolTip": "LineasCruzadas\\LineasCruzadas.cpp*",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-24T20:02:13.084Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
