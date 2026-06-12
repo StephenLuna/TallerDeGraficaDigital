@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="E2_ConoEsferaCuboToroide/E2_ConoEsferaCuboToroide.vcxproj" />
+</Solution>

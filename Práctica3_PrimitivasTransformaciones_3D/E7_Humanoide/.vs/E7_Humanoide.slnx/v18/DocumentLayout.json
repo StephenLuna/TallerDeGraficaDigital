@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Stephen\\OneDrive\\EnEste_EquipoPC\\Documents\\Code_Time\\C\u002B\u002B Lenguaje\\C\u002B\u002B_And_OpenGL\\Pr\u00E1cticas_Gr\u00E1ficasComp\\Pr\u00E1ctica_3\\E7_Humanoide\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AFD7C066-1B6A-456E-93C5-7611196DB77B}|E7_Humanoide\\E7_Humanoide.vcxproj|C:\\Users\\Stephen\\OneDrive\\EnEste_EquipoPC\\Documents\\Code_Time\\C\u002B\u002B Lenguaje\\C\u002B\u002B_And_OpenGL\\Pr\u00E1cticas_Gr\u00E1ficasComp\\Pr\u00E1ctica_3\\E7_Humanoide\\E7_Humanoide\\E7_Humanoide.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AFD7C066-1B6A-456E-93C5-7611196DB77B}|E7_Humanoide\\E7_Humanoide.vcxproj|solutionrelative:E7_Humanoide\\E7_Humanoide.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "E7_Humanoide.cpp",
+              "DocumentMoniker": "C:\\Users\\Stephen\\OneDrive\\EnEste_EquipoPC\\Documents\\Code_Time\\C\u002B\u002B Lenguaje\\C\u002B\u002B_And_OpenGL\\Pr\u00E1cticas_Gr\u00E1ficasComp\\Pr\u00E1ctica_3\\E7_Humanoide\\E7_Humanoide\\E7_Humanoide.cpp",
+              "RelativeDocumentMoniker": "E7_Humanoide\\E7_Humanoide.cpp",
+              "ToolTip": "C:\\Users\\Stephen\\OneDrive\\EnEste_EquipoPC\\Documents\\Code_Time\\C\u002B\u002B Lenguaje\\C\u002B\u002B_And_OpenGL\\Pr\u00E1cticas_Gr\u00E1ficasComp\\Pr\u00E1ctica_3\\E7_Humanoide\\E7_Humanoide\\E7_Humanoide.cpp",
+              "RelativeToolTip": "E7_Humanoide\\E7_Humanoide.cpp",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACYAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-11T23:04:26.867Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
